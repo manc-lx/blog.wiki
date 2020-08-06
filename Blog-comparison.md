@@ -6,7 +6,7 @@
 * 开源中国 (OSChina)
 * GitHub
 
-## Standard Criteria
+### Standard Criteria
 
 When assessing the pros and cons of a specific blog website, I used the following criteria.
 
@@ -18,14 +18,16 @@ When assessing the pros and cons of a specific blog website, I used the followin
 | 4 | Mobility | Support work on a mobile phone or a mobile app |
 
 
-## CSDN
+### CSDN
 | Pros        | Cons         |
 | :---------- | :----------- |
 | Active      | Cannot upload files from my company network due to company security policy   |
 | Accessibility from China mainland | balabala |
 
-## 博客园 (cnblogs)
+
+### 博客园 (cnblogs)
 | Pros        | Cons         |
 | :---------- | :----------- |
 | No ads   | Old, not fashion    |
 | abc | Upload file is limited several file-types and file size is limited to 10MB each file and 100MB totally |
+|    | Though there are new posts everyday, but there are no comments/discussions |
