@@ -22,12 +22,35 @@ When assessing the pros and cons of a specific blog website, I used the followin
 | Pros        | Cons         |
 | :---------- | :----------- |
 | Active      | Cannot upload files from my company network due to company security policy   |
-| Accessibility from China mainland | balabala |
+|   |   |
 
 
 ### 博客园 (cnblogs)
 | Pros        | Cons         |
 | :---------- | :----------- |
 | No ads   | Old, not fashion    |
-| abc | Upload file is limited several file-types and file size is limited to 10MB each file and 100MB totally |
+|    | Upload file is limited several file-types and file size is limited to 10MB each file and 100MB totally |
 |    | Though there are new posts everyday, but there are no comments/discussions |
+
+
+### 知乎
+| Pros        | Cons         |
+| :---------- | :----------- |
+|    | Need to upload files to baidu pan and reference them from that    |
+|    | Not for blog    |
+|    |     |
+
+
+### 开源中国 (OSChina)
+| Pros        | Cons         |
+| :---------- | :----------- |
+|    |     |
+|    |     |
+|    |     |
+
+
+### GitHub
+| Pros        | Cons         |
+| :---------- | :----------- |
+| More for code version control | No wiki for private repository |
+|    |     |
